@@ -1,21 +1,30 @@
-# VendoTN — Démo e-commerce (HTML/CSS/JS)
+# 🛍️ Site du Ventes
 
-Une mini boutique inspirée de Tunisianet/Mytek. Frontend pur: HTML, CSS, JavaScript — produits mockés, panier en localStorage.
+**Live Demo**: [https://yosribozrati.github.io/site-du-ventes/](https://yosribozrati.github.io/site-du-ventes/)
 
-## Démarrer
-- Ouvrez `index.html` dans votre navigateur.
-- Le panier se synchronise entre `index.html` et `cart.html` via `localStorage`.
+## 📌 Description
 
-## Structure
-- `index.html` — accueil, recherche, filtres, tri, grille produits
-- `cart.html` — panier, quantités, suppression, total
-- `styles.css` — style moderne sombre, responsive
-- `app.js` — rendu produits, recherche/tri, ajout au panier
-- `cart.js` — gestion du panier, récapitulatif
+"Site du Ventes" est une plateforme e-commerce moderne développée en HTML, CSS et JavaScript. Elle offre une expérience utilisateur fluide et responsive, idéale pour présenter des produits en ligne de manière élégante et fonctionnelle.
 
-## Personnaliser
-- Mettez vos produits dans `app.js` (tableau `products`).
-- Ajoutez de vraies images et prix TND.
-- Remplacez l'alerte de commande par une intégration réelle (API paiement/checkout).
+## 🎨 Fonctionnalités
 
-Licence: MIT (usage éducatif).
+- 🖼️ **Affichage dynamique des produits** : Présentation claire et attractive des articles.
+- 🛒 **Panier interactif** : Ajout et suppression d'articles en temps réel.
+- 📱 **Design responsive** : Optimisé pour tous les types d'écrans (desktop, tablette, mobile).
+- 🔍 **Filtrage des produits** : Recherche rapide par catégorie ou prix.
+
+## ⚙️ Technologies utilisées
+
+- HTML5
+- CSS3
+- JavaScript (Vanilla)
+- [Font Awesome](https://fontawesome.com/) pour les icônes
+
+## 🚀 Installation
+
+Clonez ce dépôt et ouvrez le fichier `index.html` dans votre navigateur préféré :
+
+```bash
+git clone https://github.com/yosribozrati/site-du-ventes.git
+cd site-du-ventes
+# Ouvrir index.html dans votre navigateur
